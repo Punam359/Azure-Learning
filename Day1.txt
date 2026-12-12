@@ -1,4 +1,5 @@
 git is a version control system.
 GitHub is a online platform for hosting git repositories.
 Learning GitHub for cloud admin.
-Now I am finding GitHub interested hope I will learn it soon.
+Now I am finding GitHub interested.
+GitHub is interesting, I have to learn it fast so that i can cover my further modules.
